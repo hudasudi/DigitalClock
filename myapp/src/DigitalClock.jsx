@@ -4,12 +4,13 @@ function DigitalClock(){
   const [time, setTime] = useState(new Date());
 
   useEffect(()=>{
+
      const interVald = setInterval(() =>{
-      setTime(new Date())
+      setTime(new Date()) // updates state every second
      },1000);
      
      return () =>{
-      clearInterval(interVald);
+      clearInterval(interVald); //cleanup
      }
   },[]);
 
